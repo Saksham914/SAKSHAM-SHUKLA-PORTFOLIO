@@ -5,7 +5,7 @@ import { motion } from "framer-motion";
 import App from "@/components/band/App";
 import TextType from "@/components/band/TextType";
 
-const skills = ["Python", "SQL", "Pandas", "NumPy", "React.js", "MySQL"];
+const skills = ["Python", "SQL", "Pandas", "Power BI", "Java", "n8n"];
 
 type HeroProps = {
   showApp: boolean;
@@ -197,7 +197,7 @@ export default function Hero({ showApp }: HeroProps) {
               textWrap: "pretty",
             }}
           >
-            Enthusiastic about data analysis, feature engineering, statistical modeling, and full-stack software development. Turning complex data and ideas into impactful digital solutions.
+            Aspiring Data Analyst building AI-powered analytics, dashboards, and backend systems with SQL, Python, and Java. Turning complex data and ideas into impactful digital solutions.
           </p>
         </motion.div>
 
