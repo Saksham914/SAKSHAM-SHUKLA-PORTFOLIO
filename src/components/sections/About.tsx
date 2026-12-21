@@ -219,10 +219,10 @@ export default function About() {
                 flexWrap: "wrap",
               }}
             >
-              {/* DOWNLOAD RESUME */}
+              {/* DOWNLOAD RESUMES */}
               <a
-                href="/Saksham_Shukla_Resume.pdf"
-                download="Saksham_Shukla_Resume.pdf"
+                href="/Saksham_Shukla_DA_Resume.pdf"
+                download="Saksham_Shukla_DA_Resume.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{ textDecoration: "none" }}
@@ -242,18 +242,55 @@ export default function About() {
                     cursor: "pointer",
                     transition: "transform 0.25s ease, opacity 0.25s ease",
                   }}
-                  onMouseEnter={(e) => {
+                  onMouseEnter={{(e) => {
                     e.currentTarget.style.transform =
                       "translateY(-2px) scale(1.03)";
                     e.currentTarget.style.opacity = "0.92";
                   }}
-                  onMouseLeave={(e) => {
+                  onMouseLeave={{(e) => {
                     e.currentTarget.style.transform = "translateY(0) scale(1)";
                     e.currentTarget.style.opacity = "1";
                   }}
                 >
                   <FileText size={14} />
-                  Download Resume
+                  DA Resume
+                </button>
+              </a>
+
+              <a
+                href="/Saksham_Shukla_SDE_Resume.pdf"
+                download="Saksham_Shukla_SDE_Resume.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{ textDecoration: "none" }}
+              >
+                <button
+                  style={{
+                    display: "flex",
+                    alignItems: "center",
+                    gap: 6,
+                    padding: "10px 18px",
+                    borderRadius: 8,
+                    border: "1px solid white",
+                    background: "transparent",
+                    color: "white",
+                    fontSize: 13,
+                    fontWeight: 600,
+                    cursor: "pointer",
+                    transition: "transform 0.25s ease, opacity 0.25s ease",
+                  }}
+                  onMouseEnter={{(e) => {
+                    e.currentTarget.style.transform =
+                      "translateY(-2px) scale(1.03)";
+                    e.currentTarget.style.opacity = "0.85";
+                  }}
+                  onMouseLeave={{(e) => {
+                    e.currentTarget.style.transform = "translateY(0) scale(1)";
+                    e.currentTarget.style.opacity = "1";
+                  }}
+                >
+                  <FileText size={14} />
+                  SDE Resume
                 </button>
               </a>
 
