@@ -178,7 +178,7 @@ export default function About() {
                 maxWidth: isMobile ? "100%" : "490px",
               }}
             >
-              B.Tech Computer Science & Engineering student at SRM Institute of Science and Technology (CGPA: 8.61). Passionate about Data Analytics, Software Development, and Machine Learning applications. Interned at DRDO (Defense Research and Development Organisation) and SR Engines India, specializing in EDA, feature engineering, statistical analysis, and full-stack web applications.
+              B.Tech Computer Science & Engineering student at SRM Institute of Science and Technology (CGPA: 8.61), graduating in 2027. Aspiring Data Analyst focused on SQL, Python, dashboards, and AI-powered analytics, with backend projects built in Java and Spring Boot. Interned at DRDO (Defence Research and Development Organisation) and SR Engines India, working on exploratory data analysis, visualisation, and reporting.
             </motion.p>
 
             {/* QUOTE */}
