@@ -6,7 +6,6 @@
 import { useEffect, useState } from 'react'
 import { useParams, useRouter } from 'next/navigation'
 import { motion, AnimatePresence } from 'framer-motion'
-import { supabase } from '@/lib/supabase'
 import { defaultProjects } from '@/lib/portfolioService'
 import {
   ArrowLeft,
@@ -50,61 +49,8 @@ export default function PortfolioDetailPage() {
     )
 
     if (fallback) {
-      setProject((prev: any) => ({
-        ...fallback,
-        ...prev,
-        title: prev?.title || fallback.title,
-        description: prev?.description || fallback.description,
-      }))
+      setProject(fallback)
     }
-
-    const fetchProject = async () => {
-      try {
-        const timeoutPromise = new Promise<any>((resolve) =>
-          setTimeout(() => resolve({ data: null }), 1200)
-        )
-
-        const supabasePromise = supabase
-          .from('projects')
-          .select('*')
-          .eq('id', id)
-          .single()
-
-        const { data } = await Promise.race([supabasePromise, timeoutPromise])
-
-        if (data) {
-          setProject((prev: any) => ({
-            ...fallback,
-            ...prev,
-            ...data,
-            live_url:
-              data.live_url ||
-              prev?.live_url ||
-              fallback?.live_url ||
-              (String(id) === '2'
-                ? 'https://github.com/Saksham914/StudyNest'
-                : ''),
-            github_url:
-              data.github_url ||
-              prev?.github_url ||
-              fallback?.github_url ||
-              data.live_url ||
-              fallback?.live_url ||
-              (String(id) === '2'
-                ? 'https://github.com/Saksham914/StudyNest'
-                : ''),
-            technologies:
-              data.technologies || prev?.technologies || fallback?.technologies || '',
-            key_features:
-              data.key_features || prev?.key_features || fallback?.key_features || '',
-          }))
-        }
-      } catch (e) {
-        console.error('Error fetching project:', e)
-      }
-    }
-
-    fetchProject()
   }, [id])
 
   const tech = (project?.technologies || '')

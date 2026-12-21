@@ -3,36 +3,47 @@ import { supabase } from '@/lib/supabase'
 export const defaultProjects = [
   {
     id: 1,
-    title: "Customer Churn Analytics & Retention Intelligence",
-    description: "Analyzed 7,043 telecom customers using Python, Pandas, NumPy, and SQL to measure churn, retention, and customer behavior. Identified 42.7% churn in month-to-month and 64.0% in New + High Value customers.",
-    image_url: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1000&auto=format&fit=crop",
-    live_url: "https://github.com/Saksham914",
-    github_url: "https://github.com/Saksham914",
-    technologies: "Python, Pandas, NumPy, SQL, Matplotlib, Seaborn",
-    key_features: "Customer Churn Prediction, Retention Rate Analysis, Cohort Analysis, Predictive Modeling",
-    created_at: "2026-01-01"
+    title: "SetuPay – Offline Payment Relay Simulator",
+    description: "Offline-first payment relay simulator in Java and Spring Boot. Payments are hybrid-encrypted, relayed through a simulated mesh network to a bridge node, and settled exactly once when connectivity returns.",
+    image_url: "https://images.unsplash.com/photo-1563986768609-322da13575f3?q=80&w=1000&auto=format&fit=crop",
+    live_url: "https://setupay-9w4g.onrender.com",
+    github_url: "https://github.com/Saksham914/SetuPay-Offline-Payment-Relay",
+    technologies: "Java, Spring Boot, AES-256-GCM, RSA-OAEP, H2, REST APIs",
+    key_features: "Hybrid Encryption, Dijkstra Mesh Routing, Idempotent Exactly-Once Settlement, 15 Automated Tests",
+    created_at: "2026-12-01"
   },
   {
     id: 2,
-    title: "StudyNest – Student Productivity Platform",
-    description: "Built a full-stack student productivity platform using React, Flask, and MySQL featuring resource management, task creation with priorities & deadlines, and a Pomodoro focus timer dashboard.",
-    image_url: "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?q=80&w=1000&auto=format&fit=crop",
-    live_url: "https://github.com/Saksham914/StudyNest",
-    github_url: "https://github.com/Saksham914/StudyNest",
-    technologies: "React, Flask, Python, MySQL, Tailwind CSS, HTML5/CSS3",
-    key_features: "Resource Management, Task Creation with Priorities & Deadlines, Pomodoro Focus Timer, Productivity Analytics Dashboard, User Authentication",
-    created_at: "2026-01-02"
+    title: "Airyap – Stranger Matching App",
+    description: "Real-time stranger-matching app where users are matched by shared interests for anonymous text chat, WebRTC voice calls, and group audio rooms.",
+    image_url: "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?q=80&w=1000&auto=format&fit=crop",
+    live_url: "https://airyap.onrender.com",
+    github_url: "https://github.com/Saksham914/Airyap",
+    technologies: "JavaScript, Node.js, Express, Socket.IO, WebRTC, Render",
+    key_features: "Interest-Based Matching, Anonymous Text Chat, WebRTC Voice Calls, Group Audio Rooms",
+    created_at: "2026-12-02"
   },
   {
     id: 3,
-    title: "Kaggle Exploratory Data Analysis & EDA (DRDO)",
-    description: "Performed comprehensive data preprocessing, feature engineering, and exploratory data analysis using Python, Pandas, NumPy, Matplotlib, and Seaborn for defense data research.",
-    image_url: "https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?q=80&w=1000&auto=format&fit=crop",
-    live_url: "https://github.com/Saksham914",
-    github_url: "https://github.com/Saksham914",
-    technologies: "Python, Pandas, NumPy, Matplotlib, Seaborn, Jupyter",
-    key_features: "Exploratory Data Analysis, Data Preprocessing, Feature Engineering, Statistical Data Research",
-    created_at: "2026-01-03"
+    title: "AI Data Analyst Agent",
+    description: "Automated daily sales reporting agent built with n8n. JavaScript calculates KPIs from Google Sheets data, Google Gemini explains the verified numbers, and the final report is delivered on Telegram in 8.7 seconds end to end.",
+    image_url: "https://images.unsplash.com/photo-1677442136019-21780ecad995?q=80&w=1000&auto=format&fit=crop",
+    live_url: "https://github.com/Saksham914/AI-Data-Analyst-Agent",
+    github_url: "https://github.com/Saksham914/AI-Data-Analyst-Agent",
+    technologies: "n8n, Docker, JavaScript, Google Gemini API, Telegram Bot API, Google Sheets",
+    key_features: "Automated KPI Calculation, Same-Weekday Baseline Comparison, AI-Generated Insights, Telegram Report Delivery",
+    created_at: "2026-12-03"
+  },
+  {
+    id: 4,
+    title: "E-commerce Sales & Customer Insights Dashboard",
+    description: "Customer segmentation dashboard using RFM analysis — Recency, Frequency, and Monetary value — to identify Loyal, Potential Loyalist, New, and At Risk customers for targeted retention actions.",
+    image_url: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1000&auto=format&fit=crop",
+    live_url: "https://e-commerce-sales-customerinsights.streamlit.app/",
+    github_url: "https://github.com/Saksham914/E-commerce_Sales_Customer_Insights",
+    technologies: "Python, Pandas, Streamlit, Altair, RFM Segmentation",
+    key_features: "RFM Customer Segmentation, At Risk Customer Identification, Interactive Dashboard, Retention Insights",
+    created_at: "2026-12-04"
   }
 ]
 
@@ -90,19 +101,9 @@ export const defaultTechStacks = [
 ]
 
 export const fetchProjects = async () => {
-  try {
-    const { data, error } = await supabase
-      .from('projects')
-      .select('*')
-      .order('created_at', { ascending: true })
-
-    if (error || !data || data.length === 0) {
-      return defaultProjects
-    }
-    return data
-  } catch {
-    return defaultProjects
-  }
+  // Projects are managed in code so the portfolio always matches the
+  // current resume and GitHub profile, in quality order.
+  return defaultProjects
 }
 
 export const fetchCertificates = async () => {
