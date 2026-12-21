@@ -242,12 +242,12 @@ export default function About() {
                     cursor: "pointer",
                     transition: "transform 0.25s ease, opacity 0.25s ease",
                   }}
-                  onMouseEnter={{(e) => {
+                  onMouseEnter={(e) => {
                     e.currentTarget.style.transform =
                       "translateY(-2px) scale(1.03)";
                     e.currentTarget.style.opacity = "0.92";
                   }}
-                  onMouseLeave={{(e) => {
+                  onMouseLeave={(e) => {
                     e.currentTarget.style.transform = "translateY(0) scale(1)";
                     e.currentTarget.style.opacity = "1";
                   }}
@@ -279,12 +279,12 @@ export default function About() {
                     cursor: "pointer",
                     transition: "transform 0.25s ease, opacity 0.25s ease",
                   }}
-                  onMouseEnter={{(e) => {
+                  onMouseEnter={(e) => {
                     e.currentTarget.style.transform =
                       "translateY(-2px) scale(1.03)";
                     e.currentTarget.style.opacity = "0.85";
                   }}
-                  onMouseLeave={{(e) => {
+                  onMouseLeave={(e) => {
                     e.currentTarget.style.transform = "translateY(0) scale(1)";
                     e.currentTarget.style.opacity = "1";
                   }}
